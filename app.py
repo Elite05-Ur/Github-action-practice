@@ -1,6 +1,6 @@
 import random
 
-number = random.randint(1, 10)
+number = random.randint(1, 100)
 guess = int(input("Guess a number : "))
 
 if guess == number:
